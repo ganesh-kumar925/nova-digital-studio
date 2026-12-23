@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="saasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F152B"/>
+      <stop offset="100%" stop-color="#0B0B14"/>
+    </linearGradient>
+    <linearGradient id="chartLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#4F8CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#saasBg)"/>
+
+  <!-- Browser Frame -->
+  <rect x="44" y="32" width="552" height="336" rx="14" fill="#101222" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="44" y="32" width="552" height="30" rx="14" fill="#181A30"/>
+  <circle cx="64" cy="47" r="4.5" fill="#F43F5E"/>
+  <circle cx="80" cy="47" r="4.5" fill="#F59E0B"/>
+  <circle cx="96" cy="47" r="4.5" fill="#10B981"/>
+  <rect x="210" y="40" width="220" height="14" rx="7" fill="#0C0D1A"/>
+
+  <!-- Centered SaaS Hero -->
+  <rect x="250" y="78" width="140" height="14" rx="7" fill="#8B5CF6" fill-opacity="0.25" stroke="#8B5CF6" stroke-opacity="0.5"/>
+  <rect x="160" y="104" width="320" height="16" rx="6" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="210" y="128" width="220" height="8" rx="4" fill="#A1A1B5" opacity="0.55"/>
+  <rect x="242" y="148" width="74" height="24" rx="6" fill="url(#chartLine)"/>
+  <rect x="326" y="148" width="74" height="24" rx="6" fill="#1E2038" stroke="#FFFFFF" stroke-opacity="0.2"/>
+
+  <!-- Dashboard Preview Panel -->
+  <rect x="86" y="190" width="468" height="158" rx="12" fill="#15172D" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <!-- KPI Row -->
+  <rect x="104" y="206" width="132" height="44" rx="8" fill="#1D1F3A"/>
+  <rect x="116" y="216" width="54" height="6" rx="3" fill="#A1A1B5" opacity="0.5"/>
+  <rect x="116" y="230" width="72" height="10" rx="5" fill="#4F8CFF"/>
+
+  <rect x="254" y="206" width="132" height="44" rx="8" fill="#1D1F3A"/>
+  <rect x="266" y="216" width="54" height="6" rx="3" fill="#A1A1B5" opacity="0.5"/>
+  <rect x="266" y="230" width="64" height="10" rx="5" fill="#8B5CF6"/>
+
+  <rect x="404" y="206" width="132" height="44" rx="8" fill="#1D1F3A"/>
+  <rect x="416" y="216" width="54" height="6" rx="3" fill="#A1A1B5" opacity="0.5"/>
+  <rect x="416" y="230" width="68" height="10" rx="5" fill="#10B981"/>
+
+  <!-- Trend Chart -->
+  <path d="M110 326 C170 318, 200 284, 260 294 C320 304, 360 264, 420 272 C460 278, 495 256, 530 250" stroke="url(#chartLine)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="260" cy="294" r="5" fill="#8B5CF6"/>
+  <circle cx="420" cy="272" r="5" fill="#4F8CFF"/>
+  <circle cx="530" cy="250" r="5" fill="#93C5FD"/>
+</svg>

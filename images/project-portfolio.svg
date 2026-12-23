@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="portBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19112A"/>
+      <stop offset="100%" stop-color="#0B0B14"/>
+    </linearGradient>
+    <linearGradient id="sculptGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#4F8CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#portBg)"/>
+
+  <!-- Browser Frame -->
+  <rect x="44" y="32" width="552" height="336" rx="14" fill="#121120" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="44" y="32" width="552" height="30" rx="14" fill="#1B182E"/>
+  <circle cx="64" cy="47" r="4.5" fill="#F43F5E"/>
+  <circle cx="80" cy="47" r="4.5" fill="#F59E0B"/>
+  <circle cx="96" cy="47" r="4.5" fill="#10B981"/>
+  <rect x="210" y="40" width="220" height="14" rx="7" fill="#0D0C18"/>
+
+  <!-- Editorial Split Layout -->
+  <rect x="74" y="84" width="60" height="8" rx="4" fill="#8B5CF6"/>
+  <rect x="74" y="108" width="220" height="20" rx="6" fill="#FFFFFF" opacity="0.94"/>
+  <rect x="74" y="136" width="180" height="20" rx="6" fill="url(#sculptGrad)"/>
+  <rect x="74" y="170" width="200" height="8" rx="4" fill="#A1A1B5" opacity="0.5"/>
+  <rect x="74" y="184" width="160" height="8" rx="4" fill="#A1A1B5" opacity="0.35"/>
+
+  <!-- Sculptural 3D Artwork Card -->
+  <rect x="336" y="84" width="230" height="132" rx="12" fill="#1B1730" stroke="#8B5CF6" stroke-opacity="0.35"/>
+  <circle cx="450" cy="150" r="42" fill="url(#sculptGrad)"/>
+  <ellipse cx="450" cy="150" rx="72" ry="22" transform="rotate(-20 450 150)" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2"/>
+
+  <!-- Case Study Grid -->
+  <rect x="74" y="236" width="152" height="110" rx="10" fill="#19162B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="88" y="250" width="124" height="58" rx="6" fill="#8B5CF6" fill-opacity="0.24"/>
+  <rect x="88" y="320" width="84" height="8" rx="4" fill="#FFFFFF" opacity="0.8"/>
+
+  <rect x="244" y="236" width="152" height="110" rx="10" fill="#19162B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="258" y="250" width="124" height="58" rx="6" fill="#4F8CFF" fill-opacity="0.24"/>
+  <rect x="258" y="320" width="96" height="8" rx="4" fill="#FFFFFF" opacity="0.8"/>
+
+  <rect x="414" y="236" width="152" height="110" rx="10" fill="#19162B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="428" y="250" width="124" height="58" rx="6" fill="url(#sculptGrad)" fill-opacity="0.3"/>
+  <rect x="428" y="320" width="76" height="8" rx="4" fill="#FFFFFF" opacity="0.8"/>
+</svg>

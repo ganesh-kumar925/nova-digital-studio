@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <radialGradient id="studioGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#4F8CFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0B0B14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191932"/>
+      <stop offset="100%" stop-color="#0E0E1D"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#4F8CFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="480" rx="20" fill="#0E0E1D"/>
+  <rect width="640" height="480" rx="20" fill="url(#studioGlow)"/>
+
+  <!-- Ambient Wall Light Bar -->
+  <rect x="140" y="62" width="360" height="6" rx="3" fill="url(#accentGrad)" opacity="0.7"/>
+
+  <!-- Ultrawide Monitor -->
+  <rect x="92" y="96" width="456" height="236" rx="14" fill="#090912" stroke="#2D2D4D" stroke-width="3"/>
+  <rect x="104" y="108" width="432" height="212" rx="8" fill="url(#screenGrad)"/>
+
+  <!-- Left Pane: UI Design Canvas -->
+  <rect x="120" y="124" width="230" height="180" rx="8" fill="#141428" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="134" y="138" width="84" height="10" rx="5" fill="#8B5CF6"/>
+  <rect x="134" y="156" width="140" height="7" rx="3.5" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="134" y="170" width="110" height="7" rx="3.5" fill="#FFFFFF" opacity="0.18"/>
+  <rect x="134" y="190" width="60" height="20" rx="6" fill="url(#accentGrad)"/>
+  <rect x="134" y="224" width="94" height="64" rx="6" fill="#4F8CFF" fill-opacity="0.16" stroke="#4F8CFF" stroke-opacity="0.4"/>
+  <rect x="238" y="224" width="96" height="64" rx="6" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-opacity="0.4"/>
+
+  <!-- Right Pane: Code Editor -->
+  <rect x="364" y="124" width="156" height="180" rx="8" fill="#0B0B16" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="378" y="140" width="50" height="6" rx="3" fill="#4F8CFF"/>
+  <rect x="434" y="140" width="62" height="6" rx="3" fill="#8B5CF6" opacity="0.7"/>
+  <rect x="388" y="158" width="96" height="6" rx="3" fill="#FFFFFF" opacity="0.25"/>
+  <rect x="388" y="174" width="76" height="6" rx="3" fill="#A78BFA" opacity="0.7"/>
+  <rect x="388" y="190" width="108" height="6" rx="3" fill="#FFFFFF" opacity="0.18"/>
+  <rect x="378" y="208" width="64" height="6" rx="3" fill="#10B981" opacity="0.8"/>
+  <rect x="388" y="226" width="92" height="6" rx="3" fill="#4F8CFF" opacity="0.6"/>
+  <rect x="388" y="242" width="104" height="6" rx="3" fill="#FFFFFF" opacity="0.2"/>
+  <rect x="378" y="260" width="48" height="6" rx="3" fill="#8B5CF6"/>
+
+  <!-- Monitor Stand -->
+  <path d="M294 332 H346 L356 376 H284 Z" fill="#1B1B32"/>
+  <rect x="248" y="374" width="144" height="8" rx="4" fill="#2A2A48"/>
+
+  <!-- Desk Surface -->
+  <rect x="48" y="382" width="544" height="14" rx="7" fill="#18182E"/>
+
+  <!-- Keyboard & Mouse -->
+  <rect x="210" y="398" width="160" height="14" rx="4" fill="#22223C"/>
+  <rect x="394" y="398" width="38" height="14" rx="7" fill="#22223C"/>
+
+  <!-- Desk Lamp / Plant Silhouette -->
+  <rect x="92" y="346" width="32" height="36" rx="6" fill="#1E1E36"/>
+  <path d="M108 346 C96 324, 96 310, 108 304 C120 310, 120 324, 108 346 Z" fill="#10B981" opacity="0.65"/>
+  <path d="M108 346 C122 330, 130 320, 126 310 C116 314, 110 328, 108 346 Z" fill="#34D399" opacity="0.45"/>
+
+  <!-- Coffee Mug -->
+  <rect x="506" y="352" width="26" height="30" rx="5" fill="#232340"/>
+  <path d="M532 358 H538 C542 358 542 374 538 374 H532" stroke="#232340" stroke-width="3"/>
+</svg>

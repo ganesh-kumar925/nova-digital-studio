@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <title>NOVA Digital Studio | Creative Web Design &amp; Development Agency</title>
+  <meta
+    name="description"
+    content="NOVA Digital Studio is a creative digital agency crafting modern websites, UI/UX design, e-commerce stores, SEO strategies, and digital brand experiences."
+  />
+  <meta
+    name="keywords"
+    content="Nova Digital Studio, web development agency, UI/UX design, e-commerce development, SEO optimization, branding, digital marketing"
+  />
+  <meta name="author" content="NOVA Digital Studio" />
+  <meta name="theme-color" content="#0B0B14" />
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NOVA Digital Studio | Digital Experiences That Move Businesses Forward" />
+  <meta
+    property="og:description"
+    content="Creative design, powerful development, and digital strategies that help ambitious brands grow."
+  />
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Page Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__logo">
+        <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+        <span>NOVA</span>
+      </div>
+      <div class="preloader__bar">
+        <div class="preloader__progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skip to Content for Accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ========================
+       1. NAVIGATION BAR
+       ======================== -->
+  <header id="header" class="header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="logo" aria-label="NOVA Digital Studio Home">
+        <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span>
+        <span class="logo__text">NOVA <span class="logo__sub">DIGITAL STUDIO</span></span>
+      </a>
+
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-menu__cta-mobile">
+          <a href="#contact" class="btn btn--primary btn--full">Get Started</a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn--primary nav-cta">Get Started</a>
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========================
+         2. HERO SECTION
+         ======================== -->
+    <section id="home" class="hero section">
+      <!-- Animated Gradient Background & Floating Elements -->
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__orb hero__orb--purple"></div>
+        <div class="hero__orb hero__orb--blue"></div>
+        <div class="hero__grid"></div>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <div class="hero__badge animate-fade-up">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Creative Web &amp; Digital Product Agency</span>
+          </div>
+
+          <h1 class="hero__title animate-fade-up delay-1">
+            We Build <span class="gradient-text">Digital Experiences</span> That Move Businesses Forward.
+          </h1>
+
+          <p class="hero__subtitle animate-fade-up delay-2">
+            Creative design, powerful development, and digital strategies that help ambitious brands grow.
+          </p>
+
+          <div class="hero__buttons animate-fade-up delay-3">
+            <a href="#projects" class="btn btn--primary btn--lg">
+              <span>Explore Our Work</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="btn btn--outline btn--lg">
+              <span>Start a Project</span>
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <!-- Small Service Highlights -->
+          <div class="hero__highlights animate-fade-up delay-4" aria-label="Core capabilities">
+            <div class="highlight-pill">
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+              <span>Web Development</span>
+            </div>
+            <div class="highlight-pill">
+              <i class="fa-solid fa-pen-nib" aria-hidden="true"></i>
+              <span>UI/UX Design</span>
+            </div>
+            <div class="highlight-pill">
+              <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+              <span>E-Commerce</span>
+            </div>
+            <div class="highlight-pill">
+              <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+              <span>SEO &amp; Growth</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual animate-fade-up delay-2">
+          <div class="hero__image-wrapper">
+            <img
+              src="images/hero-abstract.svg"
+              alt="Abstract 3D geometric digital studio illustration with glowing purple and blue glass shapes"
+              class="hero__img"
+              width="720"
+              height="450"
+            />
+            <!-- Floating Decorative Cards -->
+            <div class="floating-card floating-card--top" aria-hidden="true">
+              <div class="floating-card__icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <div>
+                <strong>Modern UI Systems</strong>
+                <span>Clean &amp; Responsive</span>
+              </div>
+            </div>
+            <div class="floating-card floating-card--bottom" aria-hidden="true">
+              <div class="floating-card__icon floating-card__icon--blue"><i class="fa-solid fa-gauge-high"></i></div>
+              <div>
+                <strong>Performance First</strong>
+                <span>Fast &amp; SEO-Ready</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         3. ABOUT US SECTION
+         ======================== -->
+    <section id="about" class="about section">
+      <div class="container about__container">
+        <div class="about__visual reveal">
+          <div class="about__image-frame">
+            <img
+              src="images/about-workspace.svg"
+              alt="Modern digital agency studio workspace with dark-mode UI design monitor and ambient lighting"
+              class="about__img"
+              loading="lazy"
+              width="640"
+              height="480"
+            />
+            <div class="about__frame-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="section-tag">About NOVA Digital Studio</span>
+          <h2 class="section-title">
+            We Turn Ideas Into <span class="gradient-text">Digital Reality.</span>
+          </h2>
+          <p class="about__lead">
+            NOVA Digital Studio is a modern creative and engineering collective focused on crafting high-impact digital products for forward-thinking businesses.
+          </p>
+          <p class="about__text">
+            We combine a creative approach with business-focused development, modern frontend technologies, and customer-focused solutions. Every layout, interaction, and line of code is designed to elevate your brand credibility and convert visitors into loyal customers.
+          </p>
+
+          <ul class="about__pillars">
+            <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Creative, strategy-led design direction</li>
+            <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Business-focused web engineering</li>
+            <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Modern, fast &amp; scalable technology</li>
+            <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Customer-focused user journeys</li>
+          </ul>
+
+          <!-- Three Illustrative Demo Statistics -->
+          <div class="about__stats-wrapper">
+            <div class="about__stats">
+              <div class="stat-card">
+                <div class="stat-card__number">
+                  <span class="counter" data-target="120">0</span><span class="stat-plus">+</span>
+                </div>
+                <p class="stat-card__label">Demo Projects Built</p>
+              </div>
+              <div class="stat-card">
+                <div class="stat-card__number">
+                  <span class="counter" data-target="98">0</span><span class="stat-plus">%</span>
+                </div>
+                <p class="stat-card__label">Sample Satisfaction Score</p>
+              </div>
+              <div class="stat-card">
+                <div class="stat-card__number">
+                  <span class="counter" data-target="45">0</span><span class="stat-plus">+</span>
+                </div>
+                <p class="stat-card__label">Illustrative Brand Concepts</p>
+              </div>
+            </div>
+            <p class="demo-note">
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+              Illustrative demo metrics shown for portfolio presentation—not verified company achievements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         4. SERVICES SECTION
+         ======================== -->
+    <section id="services" class="services section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What We Do</span>
+          <h2 class="section-title">Services Built for <span class="gradient-text">Modern Growth</span></h2>
+          <p class="section-subtitle">
+            From initial concept to launch and optimization, we deliver end-to-end digital solutions tailored to your goals.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <!-- Service A -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">Website Development</h3>
+            <p class="service-card__desc">Modern responsive websites for businesses.</p>
+            <a href="#contact" class="service-card__link" data-service="Website Development">
+              <span>Learn More</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Service B -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">UI/UX Design</h3>
+            <p class="service-card__desc">User-friendly and attractive digital experiences.</p>
+            <a href="#contact" class="service-card__link" data-service="UI/UX Design">
+              <span>Learn More</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Service C -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">E-commerce Development</h3>
+            <p class="service-card__desc">Online shopping websites and digital stores.</p>
+            <a href="#contact" class="service-card__link" data-service="E-commerce Development">
+              <span>Learn More</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Service D -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">SEO Optimization</h3>
+            <p class="service-card__desc">Search-friendly website structure and optimization.</p>
+            <a href="#contact" class="service-card__link" data-service="SEO Optimization">
+              <span>Learn More</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Service E -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-bezier-curve" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">Branding &amp; Identity</h3>
+            <p class="service-card__desc">Visual identity and brand design.</p>
+            <a href="#contact" class="service-card__link" data-service="Branding & Identity">
+              <span>Learn More</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Service F -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-bullhorn" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">Digital Marketing</h3>
+            <p class="service-card__desc">Digital growth strategies for businesses.</p>
+            <a href="#contact" class="service-card__link" data-service="Digital Marketing">
+              <span>Learn More</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         5. FEATURED PROJECTS SECTION
+         ======================== -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Selected Showcase &bull; Demo Concepts</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Demo Projects</span></h2>
+          <p class="section-subtitle">
+            Explore our fictional portfolio concepts crafted to demonstrate layout quality, UI craft, and responsive engineering.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1: Restaurant Website -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="images/project-restaurant.svg"
+                alt="Demo concept mockup of a fine-dining Restaurant Website"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
+              <span class="project-card__badge">Demo Concept</span>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__category">Hospitality &amp; Dining</span>
+              <h3 class="project-card__title">Restaurant Website</h3>
+              <p class="project-card__desc">
+                An atmospheric dining showcase featuring curated menu highlights, table reservation flow, and mobile-first elegance.
+              </p>
+              <button
+                type="button"
+                class="btn btn--outline btn--sm view-project-btn"
+                data-title="Restaurant Website (Demo Concept)"
+                data-category="Hospitality &amp; Dining"
+                data-image="images/project-restaurant.svg"
+                data-summary="A fictional fine-dining web concept designed to highlight seasonal menus, chef storytelling, and an intuitive table reservation experience across desktop and mobile."
+                data-features="Responsive Menu Grid, Interactive Table Booking UI, Atmospheric Dark Mode, Speed-Optimized Imagery"
+              >
+                <span>View Project</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2: E-commerce Website -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="images/project-ecommerce.svg"
+                alt="Demo concept mockup of a modern E-commerce Website"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
+              <span class="project-card__badge">Demo Concept</span>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__category">Retail &amp; E-Commerce</span>
+              <h3 class="project-card__title">E-commerce Website</h3>
+              <p class="project-card__desc">
+                A sleek digital storefront built for high conversion with clean product cards, quick-view modals, and frictionless checkout UI.
+              </p>
+              <button
+                type="button"
+                class="btn btn--outline btn--sm view-project-btn"
+                data-title="E-commerce Website (Demo Concept)"
+                data-category="Retail &amp; E-Commerce"
+                data-image="images/project-ecommerce.svg"
+                data-summary="A fictional modern tech and lifestyle storefront concept engineered for effortless product discovery, crisp visual hierarchy, and streamlined cart interactions."
+                data-features="Product Filtering UI, High-Contrast Product Cards, Cart Drawer Concept, Mobile Checkout Flow"
+              >
+                <span>View Project</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3: Business Landing Page -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="images/project-landing.svg"
+                alt="Demo concept mockup of a B2B Business Landing Page"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
+              <span class="project-card__badge">Demo Concept</span>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__category">SaaS &amp; B2B</span>
+              <h3 class="project-card__title">Business Landing Page</h3>
+              <p class="project-card__desc">
+                A conversion-focused B2B landing experience with clear value propositions, interactive product previews, and lead capture.
+              </p>
+              <button
+                type="button"
+                class="btn btn--outline btn--sm view-project-btn"
+                data-title="Business Landing Page (Demo Concept)"
+                data-category="SaaS &amp; B2B"
+                data-image="images/project-landing.svg"
+                data-summary="A fictional B2B SaaS growth page concept crafted to communicate product value in seconds, showcase dashboard capabilities, and drive demo requests."
+                data-features="Conversion Hero Layout, Feature Comparison Grid, Trust &amp; Demo Metrics, Lead Capture Form"
+              >
+                <span>View Project</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4: Creative Portfolio Website -->
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="images/project-portfolio.svg"
+                alt="Demo concept mockup of a Creative Portfolio Website"
+                loading="lazy"
+                width="640"
+                height="400"
+              />
+              <span class="project-card__badge">Demo Concept</span>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__category">Creative &amp; Editorial</span>
+              <h3 class="project-card__title">Creative Portfolio Website</h3>
+              <p class="project-card__desc">
+                An expressive visual portfolio blending bold typography, smooth scroll transitions, and curated case-study storytelling.
+              </p>
+              <button
+                type="button"
+                class="btn btn--outline btn--sm view-project-btn"
+                data-title="Creative Portfolio Website (Demo Concept)"
+                data-category="Creative &amp; Editorial"
+                data-image="images/project-portfolio.svg"
+                data-summary="A fictional creative director portfolio concept emphasizing editorial typography, immersive imagery, and smooth micro-interactions."
+                data-features="Editorial Grid System, Case Study Preview, Smooth Scroll Reveals, Dark Studio Aesthetic"
+              >
+                <span>View Project</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         6. WHY CHOOSE US SECTION
+         ======================== -->
+    <section id="why-us" class="why-us section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">The NOVA Advantage</span>
+          <h2 class="section-title">Why Brands <span class="gradient-text">Choose Us</span></h2>
+          <p class="section-subtitle">
+            We combine engineering discipline with creative precision so your digital presence stands out and performs reliably.
+          </p>
+        </div>
+
+        <div class="why-us__grid">
+          <div class="feature-box reveal">
+            <div class="feature-box__icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+            <h3>Modern Technologies</h3>
+            <p>Built with clean, up-to-date web standards for speed, security, and long-term maintainability.</p>
+          </div>
+          <div class="feature-box reveal">
+            <div class="feature-box__icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
+            <h3>Responsive Development</h3>
+            <p>Pixel-accurate layouts that adapt seamlessly across desktops, laptops, tablets, and phones.</p>
+          </div>
+          <div class="feature-box reveal">
+            <div class="feature-box__icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+            <h3>Creative Solutions</h3>
+            <p>Original visual direction tailored to your brand personality rather than generic cookie-cutter templates.</p>
+          </div>
+          <div class="feature-box reveal">
+            <div class="feature-box__icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+            <h3>User-Focused Design</h3>
+            <p>Intuitive navigation and clear calls-to-action designed around real visitor behavior.</p>
+          </div>
+          <div class="feature-box reveal">
+            <div class="feature-box__icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+            <h3>Clean Code</h3>
+            <p>Semantic HTML, modular CSS, and well-commented JavaScript that is effortless to scale or hand off.</p>
+          </div>
+          <div class="feature-box reveal">
+            <div class="feature-box__icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></div>
+            <h3>Attention to Detail</h3>
+            <p>Refined spacing, accessible focus states, smooth micro-interactions, and thorough cross-device testing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         7. OUR WORK PROCESS SECTION
+         ======================== -->
+    <section id="process" class="process section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">How We Work</span>
+          <h2 class="section-title">Our 4-Step <span class="gradient-text">Work Process</span></h2>
+          <p class="section-subtitle">
+            A transparent, collaborative workflow that takes your project from initial idea to a polished launch.
+          </p>
+        </div>
+
+        <div class="process__timeline">
+          <div class="process-step reveal">
+            <div class="process-step__number">01</div>
+            <div class="process-step__icon"><i class="fa-solid fa-compass" aria-hidden="true"></i></div>
+            <h3>Discovery</h3>
+            <p>Understand the client's business and requirements.</p>
+          </div>
+
+          <div class="process-step reveal">
+            <div class="process-step__number">02</div>
+            <div class="process-step__icon"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></div>
+            <h3>Planning &amp; Design</h3>
+            <p>Prepare the website structure and UI design.</p>
+          </div>
+
+          <div class="process-step reveal">
+            <div class="process-step__number">03</div>
+            <div class="process-step__icon"><i class="fa-solid fa-terminal" aria-hidden="true"></i></div>
+            <h3>Development</h3>
+            <p>Build and test the website.</p>
+          </div>
+
+          <div class="process-step reveal">
+            <div class="process-step__number">04</div>
+            <div class="process-step__icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></div>
+            <h3>Launch</h3>
+            <p>Deploy and deliver the finished project.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         8. TESTIMONIALS SECTION
+         ======================== -->
+    <section id="testimonials" class="testimonials section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Sample Feedback &bull; Demo Content</span>
+          <h2 class="section-title">Client <span class="gradient-text">Testimonials</span></h2>
+          <p class="section-subtitle">
+            Illustrative sample testimonials demonstrating how client reviews appear in this agency layout.
+          </p>
+        </div>
+
+        <div class="testimonials__grid">
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__header">
+              <div class="testimonial-card__avatar" aria-hidden="true">AR</div>
+              <div>
+                <h3 class="testimonial-card__name">Aarav Mehta</h3>
+                <p class="testimonial-card__role">Specialty Coffee Roaster &bull; Sample Client</p>
+              </div>
+            </div>
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-card__quote">
+              "NOVA Digital Studio transformed our online storefront into an experience customers genuinely enjoy browsing. Mobile checkout feels effortless."
+            </p>
+            <span class="testimonial-card__demo-tag">Illustrative Demo Review</span>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__header">
+              <div class="testimonial-card__avatar testimonial-card__avatar--blue" aria-hidden="true">PS</div>
+              <div>
+                <h3 class="testimonial-card__name">Priya Sharma</h3>
+                <p class="testimonial-card__role">B2B SaaS Founder &bull; Sample Client</p>
+              </div>
+            </div>
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-card__quote">
+              "Their structured 4-step process kept every milestone clear. The dark-mode landing page gave our product launch a sharp, credible look."
+            </p>
+            <span class="testimonial-card__demo-tag">Illustrative Demo Review</span>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__header">
+              <div class="testimonial-card__avatar" aria-hidden="true">RK</div>
+              <div>
+                <h3 class="testimonial-card__name">Rohan Kapoor</h3>
+                <p class="testimonial-card__role">Boutique Architecture Studio &bull; Sample Client</p>
+              </div>
+            </div>
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star-half-stroke" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-card__quote">
+              "Clean typography, fast loading times, and thoughtful attention to detail. Working with the studio felt organized from day one."
+            </p>
+            <span class="testimonial-card__demo-tag">Illustrative Demo Review</span>
+          </article>
+        </div>
+
+        <p class="demo-note demo-note--center reveal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          All testimonials above are fictional demo content for showcase purposes and do not represent real customer endorsements.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================
+         9. PRICING SECTION
+         ======================== -->
+    <section id="pricing" class="pricing section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Illustrative Packages &bull; Editable Demo</span>
+          <h2 class="section-title">Transparent <span class="gradient-text">Sample Pricing</span></h2>
+          <p class="section-subtitle">
+            Sample website packages in INR. You can customize these demo packages directly in your browser (saved to LocalStorage).
+          </p>
+          <div class="pricing__controls">
+            <button id="toggle-edit-pricing" type="button" class="btn btn--outline btn--sm">
+              <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+              <span>Edit Sample Packages</span>
+            </button>
+            <button id="reset-pricing" type="button" class="btn btn--ghost btn--sm">
+              <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+              <span>Reset Defaults</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Pricing Cards Container (rendered & editable via main.js + LocalStorage) -->
+        <div id="pricing-grid" class="pricing__grid"></div>
+      </div>
+    </section>
+
+    <!-- ========================
+         10. FAQ SECTION
+         ======================== -->
+    <section id="faq" class="faq section section--alt">
+      <div class="container faq__container">
+        <div class="section-header reveal">
+          <span class="section-tag">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+          <p class="section-subtitle">
+            Clear answers about timelines, mobile readiness, updates, and starting your next digital project.
+          </p>
+        </div>
+
+        <div class="faq__list reveal">
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>How long does website development take?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                A typical one-page or starter website takes 1–2 weeks, while multi-page business websites or custom e-commerce builds usually take 3–6 weeks depending on scope, content readiness, and feedback cycles.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Can I request website redesign?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Yes! We regularly modernize outdated websites—improving visual hierarchy, mobile responsiveness, loading speed, and SEO structure while preserving your brand identity and key content.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Will my website work on mobile?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Absolutely. Every website we build is responsive-first, meaning layouts, typography, navigation, and interactive elements are tested across phones, tablets, laptops, and large monitors.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Can I update website content?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Yes. Our code is cleanly structured and documented so text, images, and pricing are easy to edit—or we can integrate a user-friendly content workflow depending on your project needs.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Do you provide maintenance?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                We offer optional ongoing maintenance plans covering performance checks, content updates, UI refinements, and technical support after your website goes live.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>How can I start a project?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Simply fill out the project inquiry form below with your goals, preferred service, and estimated budget. We review your brief and kick off with a Discovery call to map out the roadmap.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         11. CONTACT SECTION
+         ======================== -->
+    <section id="contact" class="contact section">
+      <div class="container contact__container">
+        <div class="contact__info reveal">
+          <span class="section-tag">Start a Conversation</span>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Extraordinary</span></h2>
+          <p class="contact__desc">
+            Ready to elevate your digital presence? Share your project details using the form and preview how our interactive inquiry experience works.
+          </p>
+
+          <div class="contact__details">
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+              <div>
+                <strong>Demo Email</strong>
+                <span>hello@novadigital.example</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+              <div>
+                <strong>Demo Phone</strong>
+                <span>+91 98000 00000 (Fictional)</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+              <div>
+                <strong>Studio Location</strong>
+                <span>Bengaluru, India (Demo Address)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-banner">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <p>
+              <strong>Demo Form Notice:</strong> This is a static frontend portfolio demo. Submitting this form validates your inputs locally and shows a confirmation, without transmitting data to a real agency or email server.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact__form-card reveal">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name">Full Name <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  placeholder="e.g., Ananya Verma"
+                  required
+                  autocomplete="name"
+                />
+                <span class="error-message" id="error-full-name"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@company.com"
+                  required
+                  autocomplete="email"
+                />
+                <span class="error-message" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+91 98765 43210"
+                  required
+                  autocomplete="tel"
+                />
+                <span class="error-message" id="error-phone"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="company">Company Name</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  placeholder="Your brand or company"
+                  autocomplete="organization"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service">Service Required <span class="required">*</span></label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service...</option>
+                  <option value="Website Development">Website Development</option>
+                  <option value="UI/UX Design">UI/UX Design</option>
+                  <option value="E-commerce Development">E-commerce Development</option>
+                  <option value="SEO Optimization">SEO Optimization</option>
+                  <option value="Branding & Identity">Branding &amp; Identity</option>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                </select>
+                <span class="error-message" id="error-service"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">Budget Range (INR) <span class="required">*</span></label>
+                <select id="budget" name="budget" required>
+                  <option value="">Select budget range...</option>
+                  <option value="Under ₹20,000">Under ₹20,000</option>
+                  <option value="₹20,000 – ₹45,000">₹20,000 – ₹45,000</option>
+                  <option value="₹45,000 – ₹80,000">₹45,000 – ₹80,000</option>
+                  <option value="₹80,000+">₹80,000+</option>
+                </select>
+                <span class="error-message" id="error-budget"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="description">Project Description <span class="required">*</span></label>
+              <textarea
+                id="description"
+                name="description"
+                rows="4"
+                placeholder="Tell us about your goals, timeline, and what you'd like to build..."
+                required
+              ></textarea>
+              <span class="error-message" id="error-description"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full">
+              <span>Send Demo Inquiry</span>
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </button>
+
+            <div id="form-success" class="form-success" role="status" hidden>
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              <div>
+                <strong>Demo Inquiry Received!</strong>
+                <p>Thank you! Your form passed validation and was cleared. (Demo only—no data was sent to a server.)</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       12. FOOTER
+       ======================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="logo">
+          <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span>
+          <span class="logo__text">NOVA <span class="logo__sub">DIGITAL STUDIO</span></span>
+        </a>
+        <p class="footer__desc">
+          A creative digital agency showcase crafting modern websites, user interfaces, and growth-focused digital experiences.
+        </p>
+        <div class="footer__socials" aria-label="Social media links">
+          <a href="#footer" class="social-link" aria-label="Instagram (Demo)"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#footer" class="social-link" aria-label="LinkedIn (Demo)"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#footer" class="social-link" aria-label="Dribbble (Demo)"><i class="fa-brands fa-dribbble"></i></a>
+          <a href="#footer" class="social-link" aria-label="GitHub (Demo)"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#process">Work Process</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#services">Website Development</a></li>
+          <li><a href="#services">UI/UX Design</a></li>
+          <li><a href="#services">E-commerce Development</a></li>
+          <li><a href="#services">SEO Optimization</a></li>
+          <li><a href="#services">Branding &amp; Identity</a></li>
+          <li><a href="#services">Digital Marketing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__newsletter">
+        <h3>Newsletter (Demo)</h3>
+        <p>Subscribe for fictional studio updates and design notes.</p>
+        <form id="newsletter-form" class="newsletter-form" novalidate>
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="newsletter-email"
+            placeholder="Enter your email"
+            required
+          />
+          <button type="submit" class="btn btn--primary" aria-label="Subscribe to demo newsletter">
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </button>
+        </form>
+        <div class="footer__contact-mini">
+          <span><i class="fa-solid fa-envelope" aria-hidden="true"></i> hello@novadigital.example</span>
+          <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Bengaluru, India (Demo)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> NOVA Digital Studio. Portfolio Demo Project.</p>
+        <p class="footer__disclaimer">All client names, metrics, and contact details are fictional demo content.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Project Preview Modal -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close project preview">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal__media">
+        <img id="modal-image" src="" alt="" />
+      </div>
+      <div class="modal__content">
+        <span id="modal-category" class="section-tag"></span>
+        <h3 id="modal-title" class="modal__title"></h3>
+        <p id="modal-summary" class="modal__summary"></p>
+        <div id="modal-features" class="modal__features"></div>
+        <div class="modal__actions">
+          <a href="#contact" class="btn btn--primary" data-close-modal>Request Similar Project</a>
+          <button type="button" class="btn btn--outline" data-close-modal>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/animations.js"></script>
+  <script src="js/faq.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
